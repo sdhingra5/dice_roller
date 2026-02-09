@@ -5,7 +5,7 @@ void main() {
   runApp(
     MaterialApp(
       home: Scaffold(
-        body: GradientContainer(Alignment.topCenter, Alignment.bottomRight)
+        body: GradientContainer(Alignment.topLeft, Alignment.bottomRight)
       ),
     ),
   );

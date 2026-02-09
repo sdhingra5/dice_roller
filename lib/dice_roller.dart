@@ -12,11 +12,9 @@ class DiceRoller extends StatefulWidget{
 class _DiceRollerState extends State<DiceRoller>{
   var currentDiceRoll = 2;
     void rollDice() {
-      setState(
-        (){
+      setState((){
           currentDiceRoll = Random().nextInt(6)+1;
-        }
-      );
+     });
     }
   @override
   Widget build(BuildContext context) {
